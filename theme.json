@@ -1,0 +1,134 @@
+{
+  "format": 2,
+  "id": "arasaka-black-ice",
+  "name": "ARASAKA // BLACK ICE",
+  "author": "arasaka-black-ice-theme contributors",
+  "version": "0.1",
+  "description": "Thème rouge néon, coins coupés : terminal corporate détourné par un netrunner. Hommage de fan, sans lien avec CD Projekt.",
+  "palette": {
+    "accent": "#FF263F",
+    "accentStrong": "#7A0818",
+    "accent2": "#d92770",
+    "ink": "#E8E5DF",
+    "surface": "#111315",
+    "shade": "#060708",
+    "amber": "#e6a23c",
+    "steel": "#777D80",
+    "red": "#E50925"
+  },
+  "shape": {
+    "corners": "cut",
+    "cut": 12,
+    "cutSmall": 6,
+    "cutCorners": [
+      "tr",
+      "bl"
+    ]
+  },
+  "type": {
+    "family": "Inter, sans-serif",
+    "display": "Oxanium, Inter, sans-serif",
+    "displayTracking": 1.2
+  },
+  "motion": {
+    "speed": 1.3
+  },
+  "profile": "netrunner",
+  "labels": {
+    "files": "DATAVAULT",
+    "terminal": "BLACK ICE",
+    "browser": "NETWATCH",
+    "settings": "CORPORATE CONTROL",
+    "monitor": "SYSTEM DIAGNOSTICS",
+    "editor": "DATA EDITOR",
+    "apps": "APPLICATION GRID",
+    "trash": "DELETED DATA",
+    "code": "BLACK ICE DIVISION",
+    "control": "ARASAKA SYSTEM CONTROL",
+    "dock-files": "DATAVAULT",
+    "dock-terminal": "BLACK ICE",
+    "dock-browser": "NETSCAN",
+    "dock-settings": "CONTROL",
+    "dock-apps": "GRID",
+    "dock-trash": "DELETED",
+    "dock-downloads": "DOWNLOADS",
+    "dock-editor": "DATA EDITOR",
+    "dock-monitor": "DIAGNOSTICS"
+  },
+  "brand": {
+    "name": "BLACK ICE",
+    "subtitle": "BLACK ICE DIVISION"
+  },
+  "wallpaper": {
+    "default": "assets/wallpaper/black-ice-1920x1080.png",
+    "1920x1080": "assets/wallpaper/black-ice-1920x1080.png",
+    "2560x1440": "assets/wallpaper/black-ice-2560x1440.png"
+  },
+  "extensionsExclusive": {
+    "keep": [
+      "appindicatorsupport@rgcjonas.gmail.com"
+    ]
+  },
+  "extensionsToPause": [
+    "rounded-window-corners@fxgn",
+    "macos-float-panel@local",
+    "compiz-alike-magic-lamp-effect@hermes83.github.com",
+    "glass-widgets@peter-njoro.github.io",
+    "dynamic-music-pill@andbal",
+    "blur-my-shell@aunetx"
+  ],
+  "terminal": {
+    "background": "#070809",
+    "foreground": "#e7e8e9",
+    "cursor": "#ff263f",
+    "cursorText": "#070809",
+    "selectionBackground": "#7a0818",
+    "selectionForeground": "#e7e8e9",
+    "url": "#d92770",
+    "ansi": [
+      "#101316",
+      "#e50925",
+      "#4fbf67",
+      "#e6a23c",
+      "#858b91",
+      "#d92770",
+      "#c9ced4",
+      "#b8bcc0",
+      "#353b40",
+      "#ff263f",
+      "#6fd187",
+      "#f2b85c",
+      "#a3a9af",
+      "#e85a95",
+      "#e1e4e7",
+      "#ffffff"
+    ],
+    "border": {
+      "active": "#ff263f",
+      "inactive": "#353b40"
+    },
+    "tab": {
+      "activeBackground": "#7a0818",
+      "activeForeground": "#e7e8e9",
+      "inactiveBackground": "#101316",
+      "inactiveForeground": "#858b91",
+      "barBackground": "#070809"
+    }
+  },
+  "css": "/* ARASAKA // BLACK ICE: one red, thin lines, nothing soft. */\n#panel.bi-panel { background-color: rgba(7, 8, 9, 0.86); border-bottom: 1px solid rgba(255, 38, 63, 0.55); }\n#panel.bi-nodes { background-color: transparent; border-bottom-width: 0; }\n#panel.bi-panel .panel-button { text-shadow: none; }\n.bi-deck-tip { background-color: rgba(7, 8, 9, 0.96); color: #e7e8e9; border: 1px solid #ff263f; box-shadow: 0 0 10px rgba(255, 38, 63, 0.35); }\n.bi-displays-card { border: 1px solid rgba(255, 38, 63, 0.6); box-shadow: 0 0 24px rgba(255, 38, 63, 0.2); }\n.bi-displays-tile:selected, .bi-displays-button:selected { border-color: #ff263f; box-shadow: 0 0 12px rgba(255, 38, 63, 0.45); }\n.bi-notch-tab:checked { box-shadow: inset 0 -2px 0 #ff263f; }\n\n/* P1.5: HUD parts */\n.bi-widget-hud-code { color: #ff263f; }\n.bi-widget-hud-title { color: #e7e8e9; }\n.bi-hud-rule { background-color: rgba(255, 38, 63, 0.55); }\n.bi-hud-tag { color: #858b91; }\n.bi-brand-label { font-weight: 600; letter-spacing: 2.5px; color: #ff6b7a; }\n.bi-deck-tip { font-weight: 700; letter-spacing: 1.5px; }\n.bi-appearance-title { color: #ff263f; letter-spacing: 2px; }\n.bi-hud-control-head { padding-bottom: 2px; }\n.bi-seg-item:checked { background-color: #7a0818; color: #e7e8e9; box-shadow: inset 0 -2px 0 #ff263f; }\n.bi-seg-item { font-size: 8pt; letter-spacing: 1px; padding-left: 2px; padding-right: 2px; }\n\n/* V3: nodes */\n.bi-node-tab { background-color: #ff263f; }\n.bi-node-tab-key, .bi-node-tab-val { color: #060708; }\n.bi-node-key { color: #a3a8ab; }\n.bi-node-small { color: #a3a8ab; }\n\n/* V3: the clock and the calendar fill their nodes */\n.bi-widget-clock { font-size: 44pt; letter-spacing: 2px; }\n.bi-widget .bi-notch-cal { spacing: 10px; }\n.bi-widget .bi-notch-cal-title { font-size: 11pt; }\n.bi-widget .bi-notch-cal-head, .bi-widget .bi-notch-cal-day { font-size: 12pt; min-width: 44px; padding: 8px 0; }\n\n/* V3 composition */\n.bi-node-clock-seconds { color: #ff263f; }\n.bi-node-date { color: #a3a8ab; }\n.bi-clock { font-size: 15pt; font-weight: 700; letter-spacing: 3px; color: #e8e5df; }\n.bi-node-clock { letter-spacing: 3px; }\n.bi-node-big { letter-spacing: 1px; }\n\n.bi-node-code { color: #ff6b7a; }\n.bi-node-title { color: #a3a8ab; }\n\n\n.bi-clock-seconds { color: #ff263f; }\n",
+  "settings": {},
+  "icons": {
+    "files": "assets/icons-v3/files.svg",
+    "terminal": "assets/icons-v3/terminal.svg",
+    "browser": "assets/icons-v3/browser.svg",
+    "settings": "assets/icons-v3/settings.svg",
+    "editor": "assets/icons/editor.svg",
+    "monitor": "assets/icons/monitor.svg",
+    "apps": "assets/icons-v3/apps.svg",
+    "downloads": "assets/icons-v3/downloads.svg",
+    "trash": "assets/icons-v3/trash.svg"
+  },
+  "widgets": {
+    "style": "node"
+  }
+}

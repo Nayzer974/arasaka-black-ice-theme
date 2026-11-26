@@ -1,0 +1,312 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+<defs>
+<linearGradient id="base" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0b0c"/><stop offset="0.6" stop-color="#08090a"/><stop offset="1" stop-color="#0b0708"/></linearGradient>
+<radialGradient id="floor" cx="50%" cy="104%" r="62%"><stop offset="0" stop-color="#E50925" stop-opacity="0.20"/><stop offset="0.5" stop-color="#E50925" stop-opacity="0.07"/><stop offset="1" stop-color="#E50925" stop-opacity="0"/></radialGradient>
+<radialGradient id="vig" cx="50%" cy="48%" r="78%"><stop offset="0.5" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.72"/></radialGradient>
+<linearGradient id="plate" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.014"/><stop offset="1" stop-color="#ffffff" stop-opacity="0.002"/></linearGradient>
+<pattern id="grain" width="3" height="3" patternUnits="userSpaceOnUse"><rect width="1" height="1" x="0" y="0" fill="#fff" fill-opacity="0.035"/><rect width="1" height="1" x="2" y="1" fill="#000" fill-opacity="0.25"/></pattern>
+<pattern id="mesh" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M0 12 L12 0" stroke="#fff" stroke-opacity="0.018" stroke-width="1"/></pattern>
+</defs>
+<rect width="1920" height="1080" fill="url(#base)"/>
+<rect width="1920" height="1080" fill="url(#mesh)"/>
+<polygon points="3,3 309,3 327,21 327,237 21,237 3,219" fill="url(#plate)" stroke="#000" stroke-opacity="0.35" stroke-width="2"/>
+<polyline points="4,219 4,4 309,4" fill="none" stroke="#fff" stroke-opacity="0.045"/>
+<circle cx="17" cy="17" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="17" cy="16.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<circle cx="313" cy="26" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="313" cy="25.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<circle cx="17" cy="223" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="17" cy="222.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<circle cx="313" cy="223" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="313" cy="222.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<polygon points="3,243 309,243 327,261 327,517 21,517 3,499" fill="url(#plate)" stroke="#000" stroke-opacity="0.35" stroke-width="2"/>
+<polyline points="4,499 4,244 309,244" fill="none" stroke="#fff" stroke-opacity="0.045"/>
+<circle cx="17" cy="257" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="17" cy="256.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<circle cx="313" cy="266" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="313" cy="265.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<circle cx="17" cy="503" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="17" cy="502.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<circle cx="313" cy="503" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="313" cy="502.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<polygon points="3,523 309,523 327,541 327,787 21,787 3,769" fill="url(#plate)" stroke="#000" stroke-opacity="0.35" stroke-width="2"/>
+<polyline points="4,769 4,524 309,524" fill="none" stroke="#fff" stroke-opacity="0.045"/>
+<circle cx="17" cy="537" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="17" cy="536.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<circle cx="313" cy="546" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="313" cy="545.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<circle cx="17" cy="773" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="17" cy="772.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<circle cx="313" cy="773" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="313" cy="772.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<polygon points="3,793 309,793 327,811 327,1077 21,1077 3,1059" fill="url(#plate)" stroke="#000" stroke-opacity="0.35" stroke-width="2"/>
+<polyline points="4,1059 4,794 309,794" fill="none" stroke="#fff" stroke-opacity="0.045"/>
+<circle cx="17" cy="807" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="17" cy="806.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<circle cx="313" cy="816" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="313" cy="815.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<circle cx="17" cy="1063" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="17" cy="1062.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<circle cx="313" cy="1063" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="313" cy="1062.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<polygon points="333,3 679,3 697,21 697,237 351,237 333,219" fill="url(#plate)" stroke="#000" stroke-opacity="0.35" stroke-width="2"/>
+<polyline points="334,219 334,4 679,4" fill="none" stroke="#fff" stroke-opacity="0.045"/>
+<circle cx="347" cy="17" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="347" cy="16.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<circle cx="683" cy="26" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="683" cy="25.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<circle cx="347" cy="223" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="347" cy="222.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<circle cx="683" cy="223" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="683" cy="222.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<polygon points="333,243 679,243 697,261 697,517 351,517 333,499" fill="url(#plate)" stroke="#000" stroke-opacity="0.35" stroke-width="2"/>
+<polyline points="334,499 334,244 679,244" fill="none" stroke="#fff" stroke-opacity="0.045"/>
+<circle cx="347" cy="257" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="347" cy="256.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<circle cx="683" cy="266" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="683" cy="265.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<circle cx="347" cy="503" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="347" cy="502.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<circle cx="683" cy="503" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="683" cy="502.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<polygon points="333,523 679,523 697,541 697,787 351,787 333,769" fill="url(#plate)" stroke="#000" stroke-opacity="0.35" stroke-width="2"/>
+<polyline points="334,769 334,524 679,524" fill="none" stroke="#fff" stroke-opacity="0.045"/>
+<circle cx="347" cy="537" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="347" cy="536.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<circle cx="683" cy="546" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="683" cy="545.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<circle cx="347" cy="773" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="347" cy="772.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<circle cx="683" cy="773" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="683" cy="772.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<polygon points="333,793 679,793 697,811 697,1077 351,1077 333,1059" fill="url(#plate)" stroke="#000" stroke-opacity="0.35" stroke-width="2"/>
+<polyline points="334,1059 334,794 679,794" fill="none" stroke="#fff" stroke-opacity="0.045"/>
+<circle cx="347" cy="807" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="347" cy="806.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<circle cx="683" cy="816" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="683" cy="815.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<circle cx="347" cy="1063" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="347" cy="1062.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<circle cx="683" cy="1063" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="683" cy="1062.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<polygon points="703,3 989,3 1007,21 1007,237 721,237 703,219" fill="url(#plate)" stroke="#000" stroke-opacity="0.35" stroke-width="2"/>
+<polyline points="704,219 704,4 989,4" fill="none" stroke="#fff" stroke-opacity="0.045"/>
+<circle cx="717" cy="17" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="717" cy="16.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<circle cx="993" cy="26" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="993" cy="25.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<circle cx="717" cy="223" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="717" cy="222.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<circle cx="993" cy="223" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="993" cy="222.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<polygon points="703,243 989,243 1007,261 1007,517 721,517 703,499" fill="url(#plate)" stroke="#000" stroke-opacity="0.35" stroke-width="2"/>
+<polyline points="704,499 704,244 989,244" fill="none" stroke="#fff" stroke-opacity="0.045"/>
+<circle cx="717" cy="257" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="717" cy="256.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<circle cx="993" cy="266" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="993" cy="265.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<circle cx="717" cy="503" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="717" cy="502.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<circle cx="993" cy="503" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="993" cy="502.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<polygon points="703,523 989,523 1007,541 1007,787 721,787 703,769" fill="url(#plate)" stroke="#000" stroke-opacity="0.35" stroke-width="2"/>
+<polyline points="704,769 704,524 989,524" fill="none" stroke="#fff" stroke-opacity="0.045"/>
+<circle cx="717" cy="537" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="717" cy="536.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<circle cx="993" cy="546" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="993" cy="545.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<circle cx="717" cy="773" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="717" cy="772.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<circle cx="993" cy="773" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="993" cy="772.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<polygon points="703,793 989,793 1007,811 1007,1077 721,1077 703,1059" fill="url(#plate)" stroke="#000" stroke-opacity="0.35" stroke-width="2"/>
+<polyline points="704,1059 704,794 989,794" fill="none" stroke="#fff" stroke-opacity="0.045"/>
+<circle cx="717" cy="807" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="717" cy="806.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<circle cx="993" cy="816" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="993" cy="815.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<circle cx="717" cy="1063" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="717" cy="1062.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<circle cx="993" cy="1063" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="993" cy="1062.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<polygon points="1013,3 1309,3 1327,21 1327,237 1031,237 1013,219" fill="url(#plate)" stroke="#000" stroke-opacity="0.35" stroke-width="2"/>
+<polyline points="1014,219 1014,4 1309,4" fill="none" stroke="#fff" stroke-opacity="0.045"/>
+<circle cx="1027" cy="17" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="1027" cy="16.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<circle cx="1313" cy="26" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="1313" cy="25.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<circle cx="1027" cy="223" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="1027" cy="222.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<circle cx="1313" cy="223" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="1313" cy="222.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<polygon points="1013,243 1309,243 1327,261 1327,517 1031,517 1013,499" fill="url(#plate)" stroke="#000" stroke-opacity="0.35" stroke-width="2"/>
+<polyline points="1014,499 1014,244 1309,244" fill="none" stroke="#fff" stroke-opacity="0.045"/>
+<circle cx="1027" cy="257" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="1027" cy="256.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<circle cx="1313" cy="266" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="1313" cy="265.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<circle cx="1027" cy="503" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="1027" cy="502.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<circle cx="1313" cy="503" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="1313" cy="502.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<polygon points="1013,523 1309,523 1327,541 1327,787 1031,787 1013,769" fill="url(#plate)" stroke="#000" stroke-opacity="0.35" stroke-width="2"/>
+<polyline points="1014,769 1014,524 1309,524" fill="none" stroke="#fff" stroke-opacity="0.045"/>
+<circle cx="1027" cy="537" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="1027" cy="536.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<circle cx="1313" cy="546" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="1313" cy="545.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<circle cx="1027" cy="773" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="1027" cy="772.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<circle cx="1313" cy="773" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="1313" cy="772.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<polygon points="1013,793 1309,793 1327,811 1327,1077 1031,1077 1013,1059" fill="url(#plate)" stroke="#000" stroke-opacity="0.35" stroke-width="2"/>
+<polyline points="1014,1059 1014,794 1309,794" fill="none" stroke="#fff" stroke-opacity="0.045"/>
+<circle cx="1027" cy="807" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="1027" cy="806.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<circle cx="1313" cy="816" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="1313" cy="815.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<circle cx="1027" cy="1063" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="1027" cy="1062.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<circle cx="1313" cy="1063" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="1313" cy="1062.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<polygon points="1333,3 1619,3 1637,21 1637,237 1351,237 1333,219" fill="url(#plate)" stroke="#000" stroke-opacity="0.35" stroke-width="2"/>
+<polyline points="1334,219 1334,4 1619,4" fill="none" stroke="#fff" stroke-opacity="0.045"/>
+<circle cx="1347" cy="17" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="1347" cy="16.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<circle cx="1623" cy="26" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="1623" cy="25.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<circle cx="1347" cy="223" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="1347" cy="222.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<circle cx="1623" cy="223" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="1623" cy="222.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<polygon points="1333,243 1619,243 1637,261 1637,517 1351,517 1333,499" fill="url(#plate)" stroke="#000" stroke-opacity="0.35" stroke-width="2"/>
+<polyline points="1334,499 1334,244 1619,244" fill="none" stroke="#fff" stroke-opacity="0.045"/>
+<circle cx="1347" cy="257" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="1347" cy="256.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<circle cx="1623" cy="266" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="1623" cy="265.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<circle cx="1347" cy="503" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="1347" cy="502.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<circle cx="1623" cy="503" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="1623" cy="502.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<polygon points="1333,523 1619,523 1637,541 1637,787 1351,787 1333,769" fill="url(#plate)" stroke="#000" stroke-opacity="0.35" stroke-width="2"/>
+<polyline points="1334,769 1334,524 1619,524" fill="none" stroke="#fff" stroke-opacity="0.045"/>
+<circle cx="1347" cy="537" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="1347" cy="536.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<circle cx="1623" cy="546" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="1623" cy="545.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<circle cx="1347" cy="773" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="1347" cy="772.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<circle cx="1623" cy="773" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="1623" cy="772.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<polygon points="1333,793 1619,793 1637,811 1637,1077 1351,1077 1333,1059" fill="url(#plate)" stroke="#000" stroke-opacity="0.35" stroke-width="2"/>
+<polyline points="1334,1059 1334,794 1619,794" fill="none" stroke="#fff" stroke-opacity="0.045"/>
+<circle cx="1347" cy="807" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="1347" cy="806.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<circle cx="1623" cy="816" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="1623" cy="815.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<circle cx="1347" cy="1063" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="1347" cy="1062.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<circle cx="1623" cy="1063" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="1623" cy="1062.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<polygon points="1643,3 1899,3 1917,21 1917,237 1661,237 1643,219" fill="url(#plate)" stroke="#000" stroke-opacity="0.35" stroke-width="2"/>
+<polyline points="1644,219 1644,4 1899,4" fill="none" stroke="#fff" stroke-opacity="0.045"/>
+<circle cx="1657" cy="17" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="1657" cy="16.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<circle cx="1903" cy="26" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="1903" cy="25.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<circle cx="1657" cy="223" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="1657" cy="222.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<circle cx="1903" cy="223" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="1903" cy="222.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<polygon points="1643,243 1899,243 1917,261 1917,517 1661,517 1643,499" fill="url(#plate)" stroke="#000" stroke-opacity="0.35" stroke-width="2"/>
+<polyline points="1644,499 1644,244 1899,244" fill="none" stroke="#fff" stroke-opacity="0.045"/>
+<circle cx="1657" cy="257" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="1657" cy="256.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<circle cx="1903" cy="266" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="1903" cy="265.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<circle cx="1657" cy="503" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="1657" cy="502.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<circle cx="1903" cy="503" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="1903" cy="502.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<polygon points="1643,523 1899,523 1917,541 1917,787 1661,787 1643,769" fill="url(#plate)" stroke="#000" stroke-opacity="0.35" stroke-width="2"/>
+<polyline points="1644,769 1644,524 1899,524" fill="none" stroke="#fff" stroke-opacity="0.045"/>
+<circle cx="1657" cy="537" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="1657" cy="536.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<circle cx="1903" cy="546" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="1903" cy="545.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<circle cx="1657" cy="773" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="1657" cy="772.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<circle cx="1903" cy="773" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="1903" cy="772.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<polygon points="1643,793 1899,793 1917,811 1917,1077 1661,1077 1643,1059" fill="url(#plate)" stroke="#000" stroke-opacity="0.35" stroke-width="2"/>
+<polyline points="1644,1059 1644,794 1899,794" fill="none" stroke="#fff" stroke-opacity="0.045"/>
+<circle cx="1657" cy="807" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="1657" cy="806.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<circle cx="1903" cy="816" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="1903" cy="815.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<circle cx="1657" cy="1063" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="1657" cy="1062.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<circle cx="1903" cy="1063" r="2.4" fill="#000" fill-opacity="0.6"/><circle cx="1903" cy="1062.4" r="1.4" fill="#fff" fill-opacity="0.06"/>
+<polyline points="20,700 20,760 60,800 60,920" fill="none" stroke="#777D80" stroke-opacity="0.16" stroke-width="1.2"/>
+<rect x="57" y="917" width="6" height="6" fill="none" stroke="#777D80" stroke-opacity="0.3"/>
+<polyline points="1900,300 1900,380 1860,420 1860,560" fill="none" stroke="#777D80" stroke-opacity="0.16" stroke-width="1.2"/>
+<rect x="1857" y="557" width="6" height="6" fill="none" stroke="#777D80" stroke-opacity="0.3"/>
+<polyline points="150,1020 330,1020 370,980 570,980" fill="none" stroke="#777D80" stroke-opacity="0.16" stroke-width="1.2"/>
+<rect x="567" y="977" width="6" height="6" fill="none" stroke="#777D80" stroke-opacity="0.3"/>
+<polyline points="1750,1030 1550,1030 1510,990 1390,990" fill="none" stroke="#777D80" stroke-opacity="0.16" stroke-width="1.2"/>
+<rect x="1387" y="987" width="6" height="6" fill="none" stroke="#777D80" stroke-opacity="0.3"/>
+<polyline points="960,1070 960,1052 1020,1052" fill="none" stroke="#777D80" stroke-opacity="0.16" stroke-width="1.2"/>
+<rect x="1017" y="1049" width="6" height="6" fill="none" stroke="#777D80" stroke-opacity="0.3"/>
+<polyline points="30,330 100,330 130,360" fill="none" stroke="#777D80" stroke-opacity="0.16" stroke-width="1.2"/>
+<rect x="127" y="357" width="6" height="6" fill="none" stroke="#777D80" stroke-opacity="0.3"/>
+<polyline points="1890,780 1820,780 1790,750" fill="none" stroke="#777D80" stroke-opacity="0.16" stroke-width="1.2"/>
+<rect x="1787" y="747" width="6" height="6" fill="none" stroke="#777D80" stroke-opacity="0.3"/>
+<polygon points="34,92 1858,92 1886,120 1886,1012 62,1012 34,984" fill="none" stroke="#FF263F" stroke-opacity="0.16" stroke-width="1.5"/>
+<text x="22" y="120" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.2">7A</text>
+<text x="22" y="147" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">BD</text>
+<text x="22" y="174" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">FF</text>
+<text x="22" y="201" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.2">BD</text>
+<text x="22" y="228" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">FF</text>
+<text x="22" y="255" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">FF</text>
+<text x="22" y="282" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.2">FF</text>
+<text x="22" y="309" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">7A</text>
+<text x="22" y="336" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">1C</text>
+<text x="22" y="363" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.2">E9</text>
+<text x="22" y="390" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">55</text>
+<text x="22" y="417" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">FF</text>
+<text x="22" y="444" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.2">1C</text>
+<text x="22" y="471" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">55</text>
+<text x="22" y="498" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">1C</text>
+<text x="22" y="525" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.2">BD</text>
+<text x="22" y="552" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">E9</text>
+<text x="22" y="579" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">55</text>
+<text x="22" y="606" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.2">E9</text>
+<text x="22" y="633" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">7A</text>
+<text x="22" y="660" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">1C</text>
+<text x="22" y="687" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.2">7A</text>
+<text x="22" y="714" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">55</text>
+<text x="22" y="741" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">1C</text>
+<text x="22" y="768" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.2">FF</text>
+<text x="22" y="795" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">55</text>
+<text x="22" y="822" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">E9</text>
+<text x="22" y="849" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.2">BD</text>
+<text x="22" y="876" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">55</text>
+<text x="22" y="903" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">E9</text>
+<text x="22" y="930" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.2">55</text>
+<text x="22" y="957" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">1C</text>
+<text x="22" y="984" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">55</text>
+<text x="22" y="1011" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.2">7A</text>
+<text x="46" y="120" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">7A</text>
+<text x="46" y="147" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">E9</text>
+<text x="46" y="174" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.2">55</text>
+<text x="46" y="201" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">55</text>
+<text x="46" y="228" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">1C</text>
+<text x="46" y="255" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.2">1C</text>
+<text x="46" y="282" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">55</text>
+<text x="46" y="309" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">55</text>
+<text x="46" y="336" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.2">55</text>
+<text x="46" y="363" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">55</text>
+<text x="46" y="390" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">BD</text>
+<text x="46" y="417" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.2">BD</text>
+<text x="46" y="444" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">55</text>
+<text x="46" y="471" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">7A</text>
+<text x="46" y="498" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.2">FF</text>
+<text x="46" y="525" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">FF</text>
+<text x="46" y="552" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">55</text>
+<text x="46" y="579" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.2">55</text>
+<text x="46" y="606" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">FF</text>
+<text x="46" y="633" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">55</text>
+<text x="46" y="660" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.2">E9</text>
+<text x="46" y="687" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">BD</text>
+<text x="46" y="714" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">1C</text>
+<text x="46" y="741" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.2">BD</text>
+<text x="46" y="768" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">E9</text>
+<text x="46" y="795" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">55</text>
+<text x="46" y="822" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.2">55</text>
+<text x="46" y="849" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">BD</text>
+<text x="46" y="876" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">1C</text>
+<text x="46" y="903" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.2">BD</text>
+<text x="46" y="930" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">BD</text>
+<text x="46" y="957" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">7A</text>
+<text x="46" y="984" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.2">7A</text>
+<text x="46" y="1011" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">1C</text>
+<text x="1858" y="120" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">7A</text>
+<text x="1858" y="147" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.2">FF</text>
+<text x="1858" y="174" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">FF</text>
+<text x="1858" y="201" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">BD</text>
+<text x="1858" y="228" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.2">1C</text>
+<text x="1858" y="255" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">BD</text>
+<text x="1858" y="282" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">BD</text>
+<text x="1858" y="309" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.2">BD</text>
+<text x="1858" y="336" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">E9</text>
+<text x="1858" y="363" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">FF</text>
+<text x="1858" y="390" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.2">BD</text>
+<text x="1858" y="417" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">55</text>
+<text x="1858" y="444" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">E9</text>
+<text x="1858" y="471" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.2">E9</text>
+<text x="1858" y="498" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">FF</text>
+<text x="1858" y="525" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">55</text>
+<text x="1858" y="552" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.2">1C</text>
+<text x="1858" y="579" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">BD</text>
+<text x="1858" y="606" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">1C</text>
+<text x="1858" y="633" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.2">FF</text>
+<text x="1858" y="660" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">BD</text>
+<text x="1858" y="687" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">E9</text>
+<text x="1858" y="714" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.2">1C</text>
+<text x="1858" y="741" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">7A</text>
+<text x="1858" y="768" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">E9</text>
+<text x="1858" y="795" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.2">BD</text>
+<text x="1858" y="822" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">E9</text>
+<text x="1858" y="849" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">7A</text>
+<text x="1858" y="876" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.2">1C</text>
+<text x="1858" y="903" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">E9</text>
+<text x="1858" y="930" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">1C</text>
+<text x="1858" y="957" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.2">FF</text>
+<text x="1858" y="984" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">55</text>
+<text x="1858" y="1011" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">7A</text>
+<text x="1882" y="120" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.2">55</text>
+<text x="1882" y="147" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">1C</text>
+<text x="1882" y="174" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">55</text>
+<text x="1882" y="201" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.2">E9</text>
+<text x="1882" y="228" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">BD</text>
+<text x="1882" y="255" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">7A</text>
+<text x="1882" y="282" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.2">BD</text>
+<text x="1882" y="309" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">7A</text>
+<text x="1882" y="336" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">BD</text>
+<text x="1882" y="363" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.2">E9</text>
+<text x="1882" y="390" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">1C</text>
+<text x="1882" y="417" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">7A</text>
+<text x="1882" y="444" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.2">FF</text>
+<text x="1882" y="471" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">BD</text>
+<text x="1882" y="498" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">BD</text>
+<text x="1882" y="525" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.2">1C</text>
+<text x="1882" y="552" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">E9</text>
+<text x="1882" y="579" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">1C</text>
+<text x="1882" y="606" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.2">55</text>
+<text x="1882" y="633" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">BD</text>
+<text x="1882" y="660" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">7A</text>
+<text x="1882" y="687" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.2">7A</text>
+<text x="1882" y="714" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">BD</text>
+<text x="1882" y="741" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">55</text>
+<text x="1882" y="768" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.2">BD</text>
+<text x="1882" y="795" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">BD</text>
+<text x="1882" y="822" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">FF</text>
+<text x="1882" y="849" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.2">7A</text>
+<text x="1882" y="876" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">1C</text>
+<text x="1882" y="903" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">BD</text>
+<text x="1882" y="930" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.2">FF</text>
+<text x="1882" y="957" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">BD</text>
+<text x="1882" y="984" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.1">BD</text>
+<text x="1882" y="1011" font-family="DejaVu Sans Mono" font-size="9" fill="#777D80" fill-opacity="0.2">55</text>
+<polygon points="1289.1,750.0 960.0,940.0 630.9,750.0 630.9,370.0 960.0,180.0 1289.1,370.0" fill="none" stroke="#FF263F" stroke-opacity="0.05" stroke-width="2"/>
+<polygon points="1219.8,710.0 960.0,860.0 700.2,710.0 700.2,410.0 960.0,260.0 1219.8,410.0" fill="none" stroke="#777D80" stroke-opacity="0.06" stroke-width="1.5"/>
+<rect width="1920" height="1080" fill="url(#floor)"/>
+<rect x="0" y="1074" width="1920" height="2" fill="#FF263F" fill-opacity="0.22"/>
+<rect width="1920" height="1080" fill="url(#vig)"/><rect width="1920" height="1080" fill="url(#grain)"/>
+</svg>
