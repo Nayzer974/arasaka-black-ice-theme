@@ -12,7 +12,7 @@ cd arasaka-black-ice-theme
 ./install.sh
 ```
 
-Le script copie le thème dans le dossier de chaque hôte qui existe chez vous, et **n'a pas besoin de GNOMAC** :
+Le script copie le thème dans le dossier de chaque hôte qui existe chez vous, et **n'a pas besoin de GNOMAC** (voir *Compatibilité* : un hôte doit lire ce dossier pour que le thème ait un effet) :
 
 | Dossier | Lu par |
 |---|---|
@@ -39,7 +39,9 @@ Un thème déjà présent n'est jamais écrasé sans `--replace`. Test du script
 
 ## Compatibilité
 
-Le fichier `theme.json` est au format de thème n° 2 de BLACK ICE et passe son validateur sans erreur ni avertissement. C'est aussi le format des thèmes de GNOMAC ; je ne l'ai pas rejoué avec la dernière version de GNOMAC. Les champs que l'hôte ne connaît pas sont à lui d'ignorer.
+Le fichier `theme.json` est au format de thème n° 2 de BLACK ICE et passe son validateur sans erreur ni avertissement (version, auteur et licence sont lus et affichés dans ses préférences).
+
+**GNOMAC** : la version publiée de GNOMAC n'a pas (encore) de moteur de thèmes. Le dossier `~/.config/gnomac/themes/` que `install.sh` remplit n'est donc lu par rien aujourd'hui ; il est prêt pour le jour où un moteur de thèmes existera. Sans BLACK ICE ni moteur de thèmes, ce dépôt ne change que ce que `--wallpaper` et `--font` font eux-mêmes (le fond d'écran et la police).
 
 ## Licences et mentions
 

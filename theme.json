@@ -4,6 +4,7 @@
   "name": "ARASAKA // BLACK ICE",
   "author": "arasaka-black-ice-theme contributors",
   "version": "0.1",
+  "license": "GPL-3.0",
   "description": "Thème rouge néon, coins coupés : terminal corporate détourné par un netrunner. Hommage de fan, sans lien avec CD Projekt.",
   "palette": {
     "accent": "#FF263F",
